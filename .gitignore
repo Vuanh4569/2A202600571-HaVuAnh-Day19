@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local configuration / API keys
+.env
+
+# Large generated cache files (embeddings, triples cache)
+src/flat_embeddings.json
+src/cache_triples.json
+src/cache_triples_12k.json
+src/stats.json
+
+# OS files
+.DS_Store
